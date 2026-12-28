@@ -2,6 +2,18 @@
 using namespace std;
 
 int main(){
-    cout <<  "Hello guys!" << endl;
+    int a;
+    cout<<"Enter a number: ";
+    cin>>a;
+    
+    cout<<a<<endl;
+    cout<<&a<<endl;
+    cout<<a++<<endl;
+    cout<<++a<<endl;
+    cout<<a<<endl;
+    cout<<a--<<endl;
+    cout<<--a<<endl;
+    cout<<a<<endl;
+
      return 0;
 } 
